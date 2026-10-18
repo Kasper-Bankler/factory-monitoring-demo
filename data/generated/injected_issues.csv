@@ -1,0 +1,809 @@
+issue_type,record_key,description
+manual_duplicate,MAN0019,Additional observation for check CHK0021; two manual records share this check_id.
+manual_duplicate,MAN0047,Additional observation for check CHK0052; two manual records share this check_id.
+manual_duplicate,MAN0063,Additional observation for check CHK0070; two manual records share this check_id.
+manual_duplicate,MAN0107,Additional observation for check CHK0120; two manual records share this check_id.
+manual_duplicate,MAN0112,Additional observation for check CHK0124; two manual records share this check_id.
+manual_duplicate,MAN0129,Additional observation for check CHK0141; two manual records share this check_id.
+manual_duplicate,MAN0154,Additional observation for check CHK0169; two manual records share this check_id.
+manual_duplicate,MAN0384,Additional observation for check CHK0428; two manual records share this check_id.
+manual_duplicate,MAN0427,Additional observation for check CHK0474; two manual records share this check_id.
+manual_duplicate,MAN0448,Additional observation for check CHK0496; two manual records share this check_id.
+manual_duplicate,MAN0492,Additional observation for check CHK0547; two manual records share this check_id.
+manual_large_deviation,MAN0009,Check CHK0009; added +3.040983 C on top of ordinary measurement noise.
+manual_large_deviation,MAN0033,Check CHK0035; added +3.172866 C on top of ordinary measurement noise.
+manual_large_deviation,MAN0038,Check CHK0043; added -3.051796 C on top of ordinary measurement noise.
+manual_large_deviation,MAN0039,Check CHK0044; added +9.640705 %RH on top of ordinary measurement noise.
+manual_large_deviation,MAN0058,Check CHK0066; added +10.484027 %RH on top of ordinary measurement noise.
+manual_large_deviation,MAN0083,Check CHK0092; added -9.598396 %RH on top of ordinary measurement noise.
+manual_large_deviation,MAN0108,Check CHK0121; added +2.850190 C on top of ordinary measurement noise.
+manual_large_deviation,MAN0142,Check CHK0156; added +10.940447 %RH on top of ordinary measurement noise.
+manual_large_deviation,MAN0163,Check CHK0179; added +3.082568 C on top of ordinary measurement noise.
+manual_large_deviation,MAN0209,Check CHK0228; added +9.631013 %RH on top of ordinary measurement noise.
+manual_large_deviation,MAN0240,Check CHK0264; added -10.640226 %RH on top of ordinary measurement noise.
+manual_large_deviation,MAN0250,Check CHK0275; added -3.145814 C on top of ordinary measurement noise.
+manual_large_deviation,MAN0262,Check CHK0289; added -2.905181 C on top of ordinary measurement noise.
+manual_large_deviation,MAN0270,Check CHK0299; added +3.003070 C on top of ordinary measurement noise.
+manual_large_deviation,MAN0291,Check CHK0324; added -10.330207 %RH on top of ordinary measurement noise.
+manual_large_deviation,MAN0293,Check CHK0326; added +9.280864 %RH on top of ordinary measurement noise.
+manual_large_deviation,MAN0338,Check CHK0376; added +10.229752 %RH on top of ordinary measurement noise.
+manual_large_deviation,MAN0417,Check CHK0465; added +2.874615 C on top of ordinary measurement noise.
+manual_large_deviation,MAN0441,Check CHK0490; added +9.376832 %RH on top of ordinary measurement noise.
+manual_large_deviation,MAN0442,Check CHK0491; added -2.903064 C on top of ordinary measurement noise.
+manual_large_deviation,MAN0459,Check CHK0508; added -10.586927 %RH on top of ordinary measurement noise.
+manual_large_deviation,MAN0481,Check CHK0535; added -3.162528 C on top of ordinary measurement noise.
+manual_late,MAN0004,Check CHK0004; recorded 47 minutes after scheduled time.
+manual_late,MAN0036,Check CHK0039; recorded 46 minutes after scheduled time.
+manual_late,MAN0053,Check CHK0059; recorded 46 minutes after scheduled time.
+manual_late,MAN0054,Check CHK0062; recorded 47 minutes after scheduled time.
+manual_late,MAN0059,Check CHK0067; recorded 53 minutes after scheduled time.
+manual_late,MAN0125,Check CHK0138; recorded 53 minutes after scheduled time.
+manual_late,MAN0136,Check CHK0148; recorded 59 minutes after scheduled time.
+manual_late,MAN0166,Check CHK0183; recorded 54 minutes after scheduled time.
+manual_late,MAN0170,Check CHK0187; recorded 52 minutes after scheduled time.
+manual_late,MAN0197,Check CHK0216; recorded 46 minutes after scheduled time.
+manual_late,MAN0207,Check CHK0226; recorded 59 minutes after scheduled time.
+manual_late,MAN0238,Check CHK0262; recorded 48 minutes after scheduled time.
+manual_late,MAN0281,Check CHK0313; recorded 52 minutes after scheduled time.
+manual_late,MAN0289,Check CHK0322; recorded 57 minutes after scheduled time.
+manual_late,MAN0304,Check CHK0337; recorded 52 minutes after scheduled time.
+manual_late,MAN0314,Check CHK0351; recorded 56 minutes after scheduled time.
+manual_late,MAN0321,Check CHK0358; recorded 60 minutes after scheduled time.
+manual_late,MAN0326,Check CHK0363; recorded 45 minutes after scheduled time.
+manual_late,MAN0354,Check CHK0394; recorded 50 minutes after scheduled time.
+manual_late,MAN0356,Check CHK0396; recorded 47 minutes after scheduled time.
+manual_late,MAN0375,Check CHK0419; recorded 59 minutes after scheduled time.
+manual_late,MAN0385,Check CHK0429; recorded 57 minutes after scheduled time.
+manual_late,MAN0432,Check CHK0479; recorded 57 minutes after scheduled time.
+manual_late,MAN0437,Check CHK0485; recorded 60 minutes after scheduled time.
+manual_late,MAN0451,Check CHK0500; recorded 45 minutes after scheduled time.
+manual_late,MAN0453,Check CHK0502; recorded 52 minutes after scheduled time.
+manual_late,MAN0487,Check CHK0542; recorded 56 minutes after scheduled time.
+manual_late,MAN0488,Check CHK0544; recorded 50 minutes after scheduled time.
+manual_missing,CHK0010,Expected check retained; no manual record generated.
+manual_missing,CHK0011,Expected check retained; no manual record generated.
+manual_missing,CHK0020,Expected check retained; no manual record generated.
+manual_missing,CHK0036,Expected check retained; no manual record generated.
+manual_missing,CHK0040,Expected check retained; no manual record generated.
+manual_missing,CHK0041,Expected check retained; no manual record generated.
+manual_missing,CHK0049,Expected check retained; no manual record generated.
+manual_missing,CHK0054,Expected check retained; no manual record generated.
+manual_missing,CHK0060,Expected check retained; no manual record generated.
+manual_missing,CHK0061,Expected check retained; no manual record generated.
+manual_missing,CHK0071,Expected check retained; no manual record generated.
+manual_missing,CHK0086,Expected check retained; no manual record generated.
+manual_missing,CHK0093,Expected check retained; no manual record generated.
+manual_missing,CHK0097,Expected check retained; no manual record generated.
+manual_missing,CHK0102,Expected check retained; no manual record generated.
+manual_missing,CHK0110,Expected check retained; no manual record generated.
+manual_missing,CHK0117,Expected check retained; no manual record generated.
+manual_missing,CHK0136,Expected check retained; no manual record generated.
+manual_missing,CHK0151,Expected check retained; no manual record generated.
+manual_missing,CHK0155,Expected check retained; no manual record generated.
+manual_missing,CHK0157,Expected check retained; no manual record generated.
+manual_missing,CHK0166,Expected check retained; no manual record generated.
+manual_missing,CHK0173,Expected check retained; no manual record generated.
+manual_missing,CHK0180,Expected check retained; no manual record generated.
+manual_missing,CHK0202,Expected check retained; no manual record generated.
+manual_missing,CHK0211,Expected check retained; no manual record generated.
+manual_missing,CHK0235,Expected check retained; no manual record generated.
+manual_missing,CHK0239,Expected check retained; no manual record generated.
+manual_missing,CHK0241,Expected check retained; no manual record generated.
+manual_missing,CHK0243,Expected check retained; no manual record generated.
+manual_missing,CHK0261,Expected check retained; no manual record generated.
+manual_missing,CHK0272,Expected check retained; no manual record generated.
+manual_missing,CHK0280,Expected check retained; no manual record generated.
+manual_missing,CHK0286,Expected check retained; no manual record generated.
+manual_missing,CHK0290,Expected check retained; no manual record generated.
+manual_missing,CHK0293,Expected check retained; no manual record generated.
+manual_missing,CHK0300,Expected check retained; no manual record generated.
+manual_missing,CHK0303,Expected check retained; no manual record generated.
+manual_missing,CHK0307,Expected check retained; no manual record generated.
+manual_missing,CHK0315,Expected check retained; no manual record generated.
+manual_missing,CHK0338,Expected check retained; no manual record generated.
+manual_missing,CHK0342,Expected check retained; no manual record generated.
+manual_missing,CHK0347,Expected check retained; no manual record generated.
+manual_missing,CHK0348,Expected check retained; no manual record generated.
+manual_missing,CHK0370,Expected check retained; no manual record generated.
+manual_missing,CHK0383,Expected check retained; no manual record generated.
+manual_missing,CHK0387,Expected check retained; no manual record generated.
+manual_missing,CHK0400,Expected check retained; no manual record generated.
+manual_missing,CHK0404,Expected check retained; no manual record generated.
+manual_missing,CHK0415,Expected check retained; no manual record generated.
+manual_missing,CHK0418,Expected check retained; no manual record generated.
+manual_missing,CHK0426,Expected check retained; no manual record generated.
+manual_missing,CHK0435,Expected check retained; no manual record generated.
+manual_missing,CHK0436,Expected check retained; no manual record generated.
+manual_missing,CHK0439,Expected check retained; no manual record generated.
+manual_missing,CHK0455,Expected check retained; no manual record generated.
+manual_missing,CHK0482,Expected check retained; no manual record generated.
+manual_missing,CHK0488,Expected check retained; no manual record generated.
+manual_missing,CHK0497,Expected check retained; no manual record generated.
+manual_missing,CHK0515,Expected check retained; no manual record generated.
+manual_missing,CHK0518,Expected check retained; no manual record generated.
+manual_missing,CHK0522,Expected check retained; no manual record generated.
+manual_missing,CHK0525,Expected check retained; no manual record generated.
+manual_missing,CHK0529,Expected check retained; no manual record generated.
+manual_missing,CHK0538,Expected check retained; no manual record generated.
+manual_missing,CHK0543,Expected check retained; no manual record generated.
+manual_missing,CHK0555,Expected check retained; no manual record generated.
+sensor_missing,R101|Humidity|2016-01-12T02:00:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Humidity|2016-01-12T20:50:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Humidity|2016-01-13T01:30:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Humidity|2016-01-13T05:40:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Humidity|2016-01-13T20:20:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Humidity|2016-01-13T23:20:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Humidity|2016-01-14T10:10:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Humidity|2016-01-15T01:00:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Humidity|2016-01-16T00:00:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Humidity|2016-01-17T01:40:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Humidity|2016-01-17T09:40:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Humidity|2016-01-17T13:20:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Humidity|2016-01-17T16:00:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Humidity|2016-01-19T21:40:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Humidity|2016-01-21T05:00:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Humidity|2016-01-21T10:10:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Humidity|2016-01-21T18:20:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Humidity|2016-01-22T07:40:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Humidity|2016-01-22T08:20:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Humidity|2016-01-22T14:20:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Humidity|2016-01-22T16:20:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Humidity|2016-01-22T16:40:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Humidity|2016-01-22T21:50:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Humidity|2016-01-22T23:00:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Temperature|2016-01-12T09:30:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Temperature|2016-01-13T21:00:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Temperature|2016-01-13T22:40:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Temperature|2016-01-14T18:40:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Temperature|2016-01-14T21:10:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Temperature|2016-01-16T07:40:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Temperature|2016-01-16T11:20:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Temperature|2016-01-16T17:20:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Temperature|2016-01-17T13:20:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Temperature|2016-01-18T09:00:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Temperature|2016-01-18T13:20:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Temperature|2016-01-19T15:10:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Temperature|2016-01-19T20:30:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Temperature|2016-01-21T17:00:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Temperature|2016-01-21T18:40:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Temperature|2016-01-23T02:30:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Temperature|2016-01-23T08:00:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Temperature|2016-01-23T12:50:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Temperature|2016-01-24T15:10:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Temperature|2016-01-24T18:00:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R101|Temperature|2016-01-25T19:20:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R102|Humidity|2016-01-12T05:00:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R102|Humidity|2016-01-12T07:50:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R102|Humidity|2016-01-12T23:30:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R102|Humidity|2016-01-13T06:40:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R102|Humidity|2016-01-13T08:40:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R102|Humidity|2016-01-13T12:20:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R102|Humidity|2016-01-14T17:00:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R102|Humidity|2016-01-14T18:40:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R102|Humidity|2016-01-16T03:40:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R102|Humidity|2016-01-17T19:10:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R102|Humidity|2016-01-17T20:30:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R102|Humidity|2016-01-18T15:50:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R102|Humidity|2016-01-20T00:00:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R102|Humidity|2016-01-20T10:00:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R102|Humidity|2016-01-20T21:40:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R102|Humidity|2016-01-21T18:50:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R102|Humidity|2016-01-22T21:30:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R102|Humidity|2016-01-22T23:50:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R102|Humidity|2016-01-24T14:20:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R102|Humidity|2016-01-25T08:40:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R102|Humidity|2016-01-25T21:00:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R102|Temperature|2016-01-12T10:40:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R102|Temperature|2016-01-12T20:00:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R102|Temperature|2016-01-12T23:40:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R102|Temperature|2016-01-13T02:50:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R102|Temperature|2016-01-13T05:30:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R102|Temperature|2016-01-16T12:10:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R102|Temperature|2016-01-17T07:20:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R102|Temperature|2016-01-18T13:40:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R102|Temperature|2016-01-20T22:30:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R102|Temperature|2016-01-21T06:10:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R102|Temperature|2016-01-21T18:30:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R102|Temperature|2016-01-21T22:30:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R102|Temperature|2016-01-22T10:00:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R102|Temperature|2016-01-22T20:50:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R102|Temperature|2016-01-23T02:10:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R102|Temperature|2016-01-23T11:20:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R102|Temperature|2016-01-25T04:00:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R102|Temperature|2016-01-25T16:10:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Humidity|2016-01-12T10:10:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Humidity|2016-01-13T09:10:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Humidity|2016-01-13T12:00:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Humidity|2016-01-13T22:50:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Humidity|2016-01-15T02:30:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Humidity|2016-01-17T01:30:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Humidity|2016-01-17T12:20:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Humidity|2016-01-18T10:30:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Humidity|2016-01-19T05:40:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Humidity|2016-01-19T23:30:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Humidity|2016-01-20T20:40:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Humidity|2016-01-22T01:50:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Humidity|2016-01-23T10:40:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Humidity|2016-01-24T15:40:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Humidity|2016-01-25T01:00:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Humidity|2016-01-25T02:30:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Humidity|2016-01-25T06:40:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Humidity|2016-01-25T18:10:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Humidity|2016-01-25T20:40:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Temperature|2016-01-12T11:20:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Temperature|2016-01-13T03:40:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Temperature|2016-01-14T17:40:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Temperature|2016-01-14T23:10:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Temperature|2016-01-15T11:50:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Temperature|2016-01-16T21:30:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Temperature|2016-01-17T10:30:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Temperature|2016-01-17T22:50:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Temperature|2016-01-18T20:10:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Temperature|2016-01-19T22:20:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Temperature|2016-01-20T04:40:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Temperature|2016-01-20T17:00:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Temperature|2016-01-20T17:50:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Temperature|2016-01-20T18:50:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Temperature|2016-01-20T21:00:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Temperature|2016-01-20T22:50:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Temperature|2016-01-20T23:00:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Temperature|2016-01-21T05:20:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Temperature|2016-01-21T08:50:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Temperature|2016-01-22T01:10:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Temperature|2016-01-23T04:20:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Temperature|2016-01-24T05:00:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Temperature|2016-01-24T18:00:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Temperature|2016-01-24T22:20:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Temperature|2016-01-25T10:20:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R103|Temperature|2016-01-25T12:10:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R104|Humidity|2016-01-12T15:30:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R104|Humidity|2016-01-12T15:50:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R104|Humidity|2016-01-12T23:00:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R104|Humidity|2016-01-13T17:00:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R104|Humidity|2016-01-13T18:00:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R104|Humidity|2016-01-15T13:20:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R104|Humidity|2016-01-16T04:20:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R104|Humidity|2016-01-16T05:30:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R104|Humidity|2016-01-17T00:50:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R104|Humidity|2016-01-17T05:00:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R104|Humidity|2016-01-18T18:50:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R104|Humidity|2016-01-19T01:30:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R104|Humidity|2016-01-20T19:30:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R104|Humidity|2016-01-22T06:10:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R104|Humidity|2016-01-22T16:50:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R104|Humidity|2016-01-23T02:50:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R104|Humidity|2016-01-23T03:40:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R104|Humidity|2016-01-23T11:30:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R104|Humidity|2016-01-24T09:10:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R104|Humidity|2016-01-24T20:40:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R104|Temperature|2016-01-12T12:50:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R104|Temperature|2016-01-13T07:00:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R104|Temperature|2016-01-13T11:50:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R104|Temperature|2016-01-13T14:10:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R104|Temperature|2016-01-14T08:50:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R104|Temperature|2016-01-15T06:50:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R104|Temperature|2016-01-16T02:40:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R104|Temperature|2016-01-16T20:50:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R104|Temperature|2016-01-17T20:30:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R104|Temperature|2016-01-19T01:50:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R104|Temperature|2016-01-19T15:30:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R104|Temperature|2016-01-21T13:20:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R104|Temperature|2016-01-22T18:10:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R105|Humidity|2016-01-13T03:00:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R105|Humidity|2016-01-13T08:30:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R105|Humidity|2016-01-13T20:10:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R105|Humidity|2016-01-14T23:00:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R105|Humidity|2016-01-16T03:10:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R105|Humidity|2016-01-16T22:20:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R105|Humidity|2016-01-18T18:10:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R105|Humidity|2016-01-20T18:10:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R105|Humidity|2016-01-21T03:20:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R105|Humidity|2016-01-21T22:20:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R105|Humidity|2016-01-21T23:30:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R105|Humidity|2016-01-22T01:20:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R105|Humidity|2016-01-22T07:30:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R105|Humidity|2016-01-23T04:30:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R105|Humidity|2016-01-23T10:10:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R105|Humidity|2016-01-23T19:20:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R105|Humidity|2016-01-24T17:00:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R105|Humidity|2016-01-25T09:40:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R105|Temperature|2016-01-12T00:40:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R105|Temperature|2016-01-12T13:40:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R105|Temperature|2016-01-13T08:10:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R105|Temperature|2016-01-15T00:20:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R105|Temperature|2016-01-15T04:50:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R105|Temperature|2016-01-15T10:00:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R105|Temperature|2016-01-15T16:30:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R105|Temperature|2016-01-15T17:00:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R105|Temperature|2016-01-15T18:20:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R105|Temperature|2016-01-18T12:40:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R105|Temperature|2016-01-18T16:40:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R105|Temperature|2016-01-18T18:20:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R105|Temperature|2016-01-19T08:00:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R105|Temperature|2016-01-19T09:30:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R105|Temperature|2016-01-22T06:10:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R105|Temperature|2016-01-22T16:00:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R105|Temperature|2016-01-23T00:20:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R105|Temperature|2016-01-23T04:10:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R105|Temperature|2016-01-23T22:40:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R105|Temperature|2016-01-24T05:40:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R105|Temperature|2016-01-24T12:10:00,Observation removed by the 1% random missingness selection.
+sensor_missing,R105|Temperature|2016-01-25T17:00:00,Observation removed by the 1% random missingness selection.
+sensor_outage,R103|Humidity|2016-01-19T10:00:00,"R103 outage on both channels, 2016-01-19T10:00:00 <= timestamp < 2016-01-19T13:00:00."
+sensor_outage,R103|Humidity|2016-01-19T10:10:00,"R103 outage on both channels, 2016-01-19T10:00:00 <= timestamp < 2016-01-19T13:00:00."
+sensor_outage,R103|Humidity|2016-01-19T10:20:00,"R103 outage on both channels, 2016-01-19T10:00:00 <= timestamp < 2016-01-19T13:00:00."
+sensor_outage,R103|Humidity|2016-01-19T10:30:00,"R103 outage on both channels, 2016-01-19T10:00:00 <= timestamp < 2016-01-19T13:00:00."
+sensor_outage,R103|Humidity|2016-01-19T10:40:00,"R103 outage on both channels, 2016-01-19T10:00:00 <= timestamp < 2016-01-19T13:00:00."
+sensor_outage,R103|Humidity|2016-01-19T10:50:00,"R103 outage on both channels, 2016-01-19T10:00:00 <= timestamp < 2016-01-19T13:00:00."
+sensor_outage,R103|Humidity|2016-01-19T11:00:00,"R103 outage on both channels, 2016-01-19T10:00:00 <= timestamp < 2016-01-19T13:00:00."
+sensor_outage,R103|Humidity|2016-01-19T11:10:00,"R103 outage on both channels, 2016-01-19T10:00:00 <= timestamp < 2016-01-19T13:00:00."
+sensor_outage,R103|Humidity|2016-01-19T11:20:00,"R103 outage on both channels, 2016-01-19T10:00:00 <= timestamp < 2016-01-19T13:00:00."
+sensor_outage,R103|Humidity|2016-01-19T11:30:00,"R103 outage on both channels, 2016-01-19T10:00:00 <= timestamp < 2016-01-19T13:00:00."
+sensor_outage,R103|Humidity|2016-01-19T11:40:00,"R103 outage on both channels, 2016-01-19T10:00:00 <= timestamp < 2016-01-19T13:00:00."
+sensor_outage,R103|Humidity|2016-01-19T11:50:00,"R103 outage on both channels, 2016-01-19T10:00:00 <= timestamp < 2016-01-19T13:00:00."
+sensor_outage,R103|Humidity|2016-01-19T12:00:00,"R103 outage on both channels, 2016-01-19T10:00:00 <= timestamp < 2016-01-19T13:00:00."
+sensor_outage,R103|Humidity|2016-01-19T12:10:00,"R103 outage on both channels, 2016-01-19T10:00:00 <= timestamp < 2016-01-19T13:00:00."
+sensor_outage,R103|Humidity|2016-01-19T12:20:00,"R103 outage on both channels, 2016-01-19T10:00:00 <= timestamp < 2016-01-19T13:00:00."
+sensor_outage,R103|Humidity|2016-01-19T12:30:00,"R103 outage on both channels, 2016-01-19T10:00:00 <= timestamp < 2016-01-19T13:00:00."
+sensor_outage,R103|Humidity|2016-01-19T12:40:00,"R103 outage on both channels, 2016-01-19T10:00:00 <= timestamp < 2016-01-19T13:00:00."
+sensor_outage,R103|Humidity|2016-01-19T12:50:00,"R103 outage on both channels, 2016-01-19T10:00:00 <= timestamp < 2016-01-19T13:00:00."
+sensor_outage,R103|Temperature|2016-01-19T10:00:00,"R103 outage on both channels, 2016-01-19T10:00:00 <= timestamp < 2016-01-19T13:00:00."
+sensor_outage,R103|Temperature|2016-01-19T10:10:00,"R103 outage on both channels, 2016-01-19T10:00:00 <= timestamp < 2016-01-19T13:00:00."
+sensor_outage,R103|Temperature|2016-01-19T10:20:00,"R103 outage on both channels, 2016-01-19T10:00:00 <= timestamp < 2016-01-19T13:00:00."
+sensor_outage,R103|Temperature|2016-01-19T10:30:00,"R103 outage on both channels, 2016-01-19T10:00:00 <= timestamp < 2016-01-19T13:00:00."
+sensor_outage,R103|Temperature|2016-01-19T10:40:00,"R103 outage on both channels, 2016-01-19T10:00:00 <= timestamp < 2016-01-19T13:00:00."
+sensor_outage,R103|Temperature|2016-01-19T10:50:00,"R103 outage on both channels, 2016-01-19T10:00:00 <= timestamp < 2016-01-19T13:00:00."
+sensor_outage,R103|Temperature|2016-01-19T11:00:00,"R103 outage on both channels, 2016-01-19T10:00:00 <= timestamp < 2016-01-19T13:00:00."
+sensor_outage,R103|Temperature|2016-01-19T11:10:00,"R103 outage on both channels, 2016-01-19T10:00:00 <= timestamp < 2016-01-19T13:00:00."
+sensor_outage,R103|Temperature|2016-01-19T11:20:00,"R103 outage on both channels, 2016-01-19T10:00:00 <= timestamp < 2016-01-19T13:00:00."
+sensor_outage,R103|Temperature|2016-01-19T11:30:00,"R103 outage on both channels, 2016-01-19T10:00:00 <= timestamp < 2016-01-19T13:00:00."
+sensor_outage,R103|Temperature|2016-01-19T11:40:00,"R103 outage on both channels, 2016-01-19T10:00:00 <= timestamp < 2016-01-19T13:00:00."
+sensor_outage,R103|Temperature|2016-01-19T11:50:00,"R103 outage on both channels, 2016-01-19T10:00:00 <= timestamp < 2016-01-19T13:00:00."
+sensor_outage,R103|Temperature|2016-01-19T12:00:00,"R103 outage on both channels, 2016-01-19T10:00:00 <= timestamp < 2016-01-19T13:00:00."
+sensor_outage,R103|Temperature|2016-01-19T12:10:00,"R103 outage on both channels, 2016-01-19T10:00:00 <= timestamp < 2016-01-19T13:00:00."
+sensor_outage,R103|Temperature|2016-01-19T12:20:00,"R103 outage on both channels, 2016-01-19T10:00:00 <= timestamp < 2016-01-19T13:00:00."
+sensor_outage,R103|Temperature|2016-01-19T12:30:00,"R103 outage on both channels, 2016-01-19T10:00:00 <= timestamp < 2016-01-19T13:00:00."
+sensor_outage,R103|Temperature|2016-01-19T12:40:00,"R103 outage on both channels, 2016-01-19T10:00:00 <= timestamp < 2016-01-19T13:00:00."
+sensor_outage,R103|Temperature|2016-01-19T12:50:00,"R103 outage on both channels, 2016-01-19T10:00:00 <= timestamp < 2016-01-19T13:00:00."
+sensor_spike,R101|Humidity|2016-01-14T11:20:00,Single 10-minute slot; added +18.000000 to source 42.863333.
+sensor_spike,R101|Temperature|2016-01-14T11:00:00,Single 10-minute slot; added +8.000000 to source 18.917500.
+sensor_spike,R102|Humidity|2016-01-15T11:20:00,Single 10-minute slot; added +18.000000 to source 39.790000.
+sensor_spike,R102|Temperature|2016-01-15T11:00:00,Single 10-minute slot; added -8.000000 to source 20.390000.
+sensor_spike,R103|Humidity|2016-01-16T11:20:00,Single 10-minute slot; added +18.000000 to source 42.245000.
+sensor_spike,R103|Temperature|2016-01-16T11:00:00,Single 10-minute slot; added +8.000000 to source 20.500000.
+sensor_spike,R104|Humidity|2016-01-17T11:20:00,Single 10-minute slot; added +18.000000 to source 50.260000.
+sensor_spike,R104|Temperature|2016-01-17T11:00:00,Single 10-minute slot; added -8.000000 to source 18.100000.
+sensor_spike,R105|Humidity|2016-01-18T11:20:00,Single 10-minute slot; added +18.000000 to source 35.500000.
+sensor_spike,R105|Temperature|2016-01-18T11:00:00,Single 10-minute slot; added +8.000000 to source 19.100000.
+sensor_temperature_drift,R104|Temperature|2016-01-23T00:00:00,R104 temperature bias +0.006944 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T00:10:00,R104 temperature bias +0.013889 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T00:20:00,R104 temperature bias +0.020833 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T00:30:00,R104 temperature bias +0.027778 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T00:40:00,R104 temperature bias +0.034722 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T00:50:00,R104 temperature bias +0.041667 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T01:00:00,R104 temperature bias +0.048611 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T01:10:00,R104 temperature bias +0.055556 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T01:20:00,R104 temperature bias +0.062500 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T01:30:00,R104 temperature bias +0.069444 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T01:40:00,R104 temperature bias +0.076389 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T01:50:00,R104 temperature bias +0.083333 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T02:00:00,R104 temperature bias +0.090278 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T02:10:00,R104 temperature bias +0.097222 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T02:20:00,R104 temperature bias +0.104167 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T02:30:00,R104 temperature bias +0.111111 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T02:40:00,R104 temperature bias +0.118056 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T02:50:00,R104 temperature bias +0.125000 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T03:00:00,R104 temperature bias +0.131944 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T03:10:00,R104 temperature bias +0.138889 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T03:20:00,R104 temperature bias +0.145833 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T03:30:00,R104 temperature bias +0.152778 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T03:40:00,R104 temperature bias +0.159722 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T03:50:00,R104 temperature bias +0.166667 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T04:00:00,R104 temperature bias +0.173611 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T04:10:00,R104 temperature bias +0.180556 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T04:20:00,R104 temperature bias +0.187500 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T04:30:00,R104 temperature bias +0.194444 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T04:40:00,R104 temperature bias +0.201389 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T04:50:00,R104 temperature bias +0.208333 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T05:00:00,R104 temperature bias +0.215278 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T05:10:00,R104 temperature bias +0.222222 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T05:20:00,R104 temperature bias +0.229167 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T05:30:00,R104 temperature bias +0.236111 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T05:40:00,R104 temperature bias +0.243056 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T05:50:00,R104 temperature bias +0.250000 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T06:00:00,R104 temperature bias +0.256944 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T06:10:00,R104 temperature bias +0.263889 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T06:20:00,R104 temperature bias +0.270833 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T06:30:00,R104 temperature bias +0.277778 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T06:40:00,R104 temperature bias +0.284722 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T06:50:00,R104 temperature bias +0.291667 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T07:00:00,R104 temperature bias +0.298611 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T07:10:00,R104 temperature bias +0.305556 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T07:20:00,R104 temperature bias +0.312500 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T07:30:00,R104 temperature bias +0.319444 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T07:40:00,R104 temperature bias +0.326389 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T07:50:00,R104 temperature bias +0.333333 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T08:00:00,R104 temperature bias +0.340278 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T08:10:00,R104 temperature bias +0.347222 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T08:20:00,R104 temperature bias +0.354167 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T08:30:00,R104 temperature bias +0.361111 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T08:40:00,R104 temperature bias +0.368056 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T08:50:00,R104 temperature bias +0.375000 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T09:00:00,R104 temperature bias +0.381944 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T09:10:00,R104 temperature bias +0.388889 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T09:20:00,R104 temperature bias +0.395833 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T09:30:00,R104 temperature bias +0.402778 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T09:40:00,R104 temperature bias +0.409722 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T09:50:00,R104 temperature bias +0.416667 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T10:00:00,R104 temperature bias +0.423611 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T10:10:00,R104 temperature bias +0.430556 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T10:20:00,R104 temperature bias +0.437500 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T10:30:00,R104 temperature bias +0.444444 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T10:40:00,R104 temperature bias +0.451389 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T10:50:00,R104 temperature bias +0.458333 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T11:00:00,R104 temperature bias +0.465278 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T11:10:00,R104 temperature bias +0.472222 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T11:20:00,R104 temperature bias +0.479167 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T11:30:00,R104 temperature bias +0.486111 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T11:40:00,R104 temperature bias +0.493056 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T11:50:00,R104 temperature bias +0.500000 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T12:00:00,R104 temperature bias +0.506944 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T12:10:00,R104 temperature bias +0.513889 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T12:20:00,R104 temperature bias +0.520833 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T12:30:00,R104 temperature bias +0.527778 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T12:40:00,R104 temperature bias +0.534722 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T12:50:00,R104 temperature bias +0.541667 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T13:00:00,R104 temperature bias +0.548611 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T13:10:00,R104 temperature bias +0.555556 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T13:20:00,R104 temperature bias +0.562500 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T13:30:00,R104 temperature bias +0.569444 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T13:40:00,R104 temperature bias +0.576389 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T13:50:00,R104 temperature bias +0.583333 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T14:00:00,R104 temperature bias +0.590278 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T14:10:00,R104 temperature bias +0.597222 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T14:20:00,R104 temperature bias +0.604167 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T14:30:00,R104 temperature bias +0.611111 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T14:40:00,R104 temperature bias +0.618056 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T14:50:00,R104 temperature bias +0.625000 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T15:00:00,R104 temperature bias +0.631944 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T15:10:00,R104 temperature bias +0.638889 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T15:20:00,R104 temperature bias +0.645833 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T15:30:00,R104 temperature bias +0.652778 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T15:40:00,R104 temperature bias +0.659722 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T15:50:00,R104 temperature bias +0.666667 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T16:00:00,R104 temperature bias +0.673611 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T16:10:00,R104 temperature bias +0.680556 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T16:20:00,R104 temperature bias +0.687500 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T16:30:00,R104 temperature bias +0.694444 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T16:40:00,R104 temperature bias +0.701389 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T16:50:00,R104 temperature bias +0.708333 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T17:00:00,R104 temperature bias +0.715278 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T17:10:00,R104 temperature bias +0.722222 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T17:20:00,R104 temperature bias +0.729167 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T17:30:00,R104 temperature bias +0.736111 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T17:40:00,R104 temperature bias +0.743056 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T17:50:00,R104 temperature bias +0.750000 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T18:00:00,R104 temperature bias +0.756944 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T18:10:00,R104 temperature bias +0.763889 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T18:20:00,R104 temperature bias +0.770833 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T18:30:00,R104 temperature bias +0.777778 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T18:40:00,R104 temperature bias +0.784722 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T18:50:00,R104 temperature bias +0.791667 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T19:00:00,R104 temperature bias +0.798611 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T19:10:00,R104 temperature bias +0.805556 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T19:20:00,R104 temperature bias +0.812500 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T19:30:00,R104 temperature bias +0.819444 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T19:40:00,R104 temperature bias +0.826389 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T19:50:00,R104 temperature bias +0.833333 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T20:00:00,R104 temperature bias +0.840278 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T20:10:00,R104 temperature bias +0.847222 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T20:20:00,R104 temperature bias +0.854167 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T20:30:00,R104 temperature bias +0.861111 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T20:40:00,R104 temperature bias +0.868056 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T20:50:00,R104 temperature bias +0.875000 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T21:00:00,R104 temperature bias +0.881944 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T21:10:00,R104 temperature bias +0.888889 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T21:20:00,R104 temperature bias +0.895833 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T21:30:00,R104 temperature bias +0.902778 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T21:40:00,R104 temperature bias +0.909722 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T21:50:00,R104 temperature bias +0.916667 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T22:00:00,R104 temperature bias +0.923611 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T22:10:00,R104 temperature bias +0.930556 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T22:20:00,R104 temperature bias +0.937500 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T22:30:00,R104 temperature bias +0.944444 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T22:40:00,R104 temperature bias +0.951389 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T22:50:00,R104 temperature bias +0.958333 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T23:00:00,R104 temperature bias +0.965278 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T23:10:00,R104 temperature bias +0.972222 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T23:20:00,R104 temperature bias +0.979167 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T23:30:00,R104 temperature bias +0.986111 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T23:40:00,R104 temperature bias +0.993056 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-23T23:50:00,R104 temperature bias +1.000000 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T00:00:00,R104 temperature bias +1.006944 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T00:10:00,R104 temperature bias +1.013889 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T00:20:00,R104 temperature bias +1.020833 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T00:30:00,R104 temperature bias +1.027778 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T00:40:00,R104 temperature bias +1.034722 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T00:50:00,R104 temperature bias +1.041667 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T01:00:00,R104 temperature bias +1.048611 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T01:10:00,R104 temperature bias +1.055556 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T01:20:00,R104 temperature bias +1.062500 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T01:30:00,R104 temperature bias +1.069444 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T01:40:00,R104 temperature bias +1.076389 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T01:50:00,R104 temperature bias +1.083333 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T02:00:00,R104 temperature bias +1.090278 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T02:10:00,R104 temperature bias +1.097222 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T02:20:00,R104 temperature bias +1.104167 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T02:30:00,R104 temperature bias +1.111111 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T02:40:00,R104 temperature bias +1.118056 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T02:50:00,R104 temperature bias +1.125000 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T03:00:00,R104 temperature bias +1.131944 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T03:10:00,R104 temperature bias +1.138889 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T03:20:00,R104 temperature bias +1.145833 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T03:30:00,R104 temperature bias +1.152778 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T03:40:00,R104 temperature bias +1.159722 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T03:50:00,R104 temperature bias +1.166667 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T04:00:00,R104 temperature bias +1.173611 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T04:10:00,R104 temperature bias +1.180556 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T04:20:00,R104 temperature bias +1.187500 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T04:30:00,R104 temperature bias +1.194444 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T04:40:00,R104 temperature bias +1.201389 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T04:50:00,R104 temperature bias +1.208333 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T05:00:00,R104 temperature bias +1.215278 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T05:10:00,R104 temperature bias +1.222222 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T05:20:00,R104 temperature bias +1.229167 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T05:30:00,R104 temperature bias +1.236111 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T05:40:00,R104 temperature bias +1.243056 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T05:50:00,R104 temperature bias +1.250000 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T06:00:00,R104 temperature bias +1.256944 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T06:10:00,R104 temperature bias +1.263889 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T06:20:00,R104 temperature bias +1.270833 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T06:30:00,R104 temperature bias +1.277778 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T06:40:00,R104 temperature bias +1.284722 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T06:50:00,R104 temperature bias +1.291667 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T07:00:00,R104 temperature bias +1.298611 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T07:10:00,R104 temperature bias +1.305556 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T07:20:00,R104 temperature bias +1.312500 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T07:30:00,R104 temperature bias +1.319444 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T07:40:00,R104 temperature bias +1.326389 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T07:50:00,R104 temperature bias +1.333333 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T08:00:00,R104 temperature bias +1.340278 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T08:10:00,R104 temperature bias +1.347222 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T08:20:00,R104 temperature bias +1.354167 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T08:30:00,R104 temperature bias +1.361111 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T08:40:00,R104 temperature bias +1.368056 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T08:50:00,R104 temperature bias +1.375000 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T09:00:00,R104 temperature bias +1.381944 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T09:10:00,R104 temperature bias +1.388889 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T09:20:00,R104 temperature bias +1.395833 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T09:30:00,R104 temperature bias +1.402778 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T09:40:00,R104 temperature bias +1.409722 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T09:50:00,R104 temperature bias +1.416667 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T10:00:00,R104 temperature bias +1.423611 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T10:10:00,R104 temperature bias +1.430556 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T10:20:00,R104 temperature bias +1.437500 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T10:30:00,R104 temperature bias +1.444444 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T10:40:00,R104 temperature bias +1.451389 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T10:50:00,R104 temperature bias +1.458333 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T11:00:00,R104 temperature bias +1.465278 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T11:10:00,R104 temperature bias +1.472222 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T11:20:00,R104 temperature bias +1.479167 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T11:30:00,R104 temperature bias +1.486111 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T11:40:00,R104 temperature bias +1.493056 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T11:50:00,R104 temperature bias +1.500000 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T12:00:00,R104 temperature bias +1.506944 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T12:10:00,R104 temperature bias +1.513889 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T12:20:00,R104 temperature bias +1.520833 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T12:30:00,R104 temperature bias +1.527778 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T12:40:00,R104 temperature bias +1.534722 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T12:50:00,R104 temperature bias +1.541667 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T13:00:00,R104 temperature bias +1.548611 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T13:10:00,R104 temperature bias +1.555556 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T13:20:00,R104 temperature bias +1.562500 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T13:30:00,R104 temperature bias +1.569444 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T13:40:00,R104 temperature bias +1.576389 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T13:50:00,R104 temperature bias +1.583333 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T14:00:00,R104 temperature bias +1.590278 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T14:10:00,R104 temperature bias +1.597222 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T14:20:00,R104 temperature bias +1.604167 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T14:30:00,R104 temperature bias +1.611111 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T14:40:00,R104 temperature bias +1.618056 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T14:50:00,R104 temperature bias +1.625000 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T15:00:00,R104 temperature bias +1.631944 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T15:10:00,R104 temperature bias +1.638889 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T15:20:00,R104 temperature bias +1.645833 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T15:30:00,R104 temperature bias +1.652778 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T15:40:00,R104 temperature bias +1.659722 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T15:50:00,R104 temperature bias +1.666667 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T16:00:00,R104 temperature bias +1.673611 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T16:10:00,R104 temperature bias +1.680556 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T16:20:00,R104 temperature bias +1.687500 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T16:30:00,R104 temperature bias +1.694444 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T16:40:00,R104 temperature bias +1.701389 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T16:50:00,R104 temperature bias +1.708333 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T17:00:00,R104 temperature bias +1.715278 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T17:10:00,R104 temperature bias +1.722222 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T17:20:00,R104 temperature bias +1.729167 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T17:30:00,R104 temperature bias +1.736111 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T17:40:00,R104 temperature bias +1.743056 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T17:50:00,R104 temperature bias +1.750000 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T18:00:00,R104 temperature bias +1.756944 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T18:10:00,R104 temperature bias +1.763889 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T18:20:00,R104 temperature bias +1.770833 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T18:30:00,R104 temperature bias +1.777778 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T18:40:00,R104 temperature bias +1.784722 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T18:50:00,R104 temperature bias +1.791667 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T19:00:00,R104 temperature bias +1.798611 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T19:10:00,R104 temperature bias +1.805556 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T19:20:00,R104 temperature bias +1.812500 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T19:30:00,R104 temperature bias +1.819444 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T19:40:00,R104 temperature bias +1.826389 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T19:50:00,R104 temperature bias +1.833333 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T20:00:00,R104 temperature bias +1.840278 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T20:10:00,R104 temperature bias +1.847222 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T20:20:00,R104 temperature bias +1.854167 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T20:30:00,R104 temperature bias +1.861111 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T20:40:00,R104 temperature bias +1.868056 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T20:50:00,R104 temperature bias +1.875000 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T21:00:00,R104 temperature bias +1.881944 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T21:10:00,R104 temperature bias +1.888889 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T21:20:00,R104 temperature bias +1.895833 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T21:30:00,R104 temperature bias +1.902778 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T21:40:00,R104 temperature bias +1.909722 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T21:50:00,R104 temperature bias +1.916667 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T22:00:00,R104 temperature bias +1.923611 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T22:10:00,R104 temperature bias +1.930556 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T22:20:00,R104 temperature bias +1.937500 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T22:30:00,R104 temperature bias +1.944444 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T22:40:00,R104 temperature bias +1.951389 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T22:50:00,R104 temperature bias +1.958333 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T23:00:00,R104 temperature bias +1.965278 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T23:10:00,R104 temperature bias +1.972222 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T23:20:00,R104 temperature bias +1.979167 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T23:30:00,R104 temperature bias +1.986111 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T23:40:00,R104 temperature bias +1.993056 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-24T23:50:00,R104 temperature bias +2.000000 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T00:00:00,R104 temperature bias +2.006944 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T00:10:00,R104 temperature bias +2.013889 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T00:20:00,R104 temperature bias +2.020833 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T00:30:00,R104 temperature bias +2.027778 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T00:40:00,R104 temperature bias +2.034722 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T00:50:00,R104 temperature bias +2.041667 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T01:00:00,R104 temperature bias +2.048611 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T01:10:00,R104 temperature bias +2.055556 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T01:20:00,R104 temperature bias +2.062500 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T01:30:00,R104 temperature bias +2.069444 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T01:40:00,R104 temperature bias +2.076389 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T01:50:00,R104 temperature bias +2.083333 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T02:00:00,R104 temperature bias +2.090278 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T02:10:00,R104 temperature bias +2.097222 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T02:20:00,R104 temperature bias +2.104167 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T02:30:00,R104 temperature bias +2.111111 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T02:40:00,R104 temperature bias +2.118056 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T02:50:00,R104 temperature bias +2.125000 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T03:00:00,R104 temperature bias +2.131944 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T03:10:00,R104 temperature bias +2.138889 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T03:20:00,R104 temperature bias +2.145833 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T03:30:00,R104 temperature bias +2.152778 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T03:40:00,R104 temperature bias +2.159722 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T03:50:00,R104 temperature bias +2.166667 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T04:00:00,R104 temperature bias +2.173611 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T04:10:00,R104 temperature bias +2.180556 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T04:20:00,R104 temperature bias +2.187500 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T04:30:00,R104 temperature bias +2.194444 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T04:40:00,R104 temperature bias +2.201389 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T04:50:00,R104 temperature bias +2.208333 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T05:00:00,R104 temperature bias +2.215278 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T05:10:00,R104 temperature bias +2.222222 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T05:20:00,R104 temperature bias +2.229167 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T05:30:00,R104 temperature bias +2.236111 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T05:40:00,R104 temperature bias +2.243056 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T05:50:00,R104 temperature bias +2.250000 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T06:00:00,R104 temperature bias +2.256944 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T06:10:00,R104 temperature bias +2.263889 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T06:20:00,R104 temperature bias +2.270833 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T06:30:00,R104 temperature bias +2.277778 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T06:40:00,R104 temperature bias +2.284722 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T06:50:00,R104 temperature bias +2.291667 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T07:00:00,R104 temperature bias +2.298611 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T07:10:00,R104 temperature bias +2.305556 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T07:20:00,R104 temperature bias +2.312500 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T07:30:00,R104 temperature bias +2.319444 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T07:40:00,R104 temperature bias +2.326389 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T07:50:00,R104 temperature bias +2.333333 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T08:00:00,R104 temperature bias +2.340278 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T08:10:00,R104 temperature bias +2.347222 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T08:20:00,R104 temperature bias +2.354167 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T08:30:00,R104 temperature bias +2.361111 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T08:40:00,R104 temperature bias +2.368056 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T08:50:00,R104 temperature bias +2.375000 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T09:00:00,R104 temperature bias +2.381944 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T09:10:00,R104 temperature bias +2.388889 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T09:20:00,R104 temperature bias +2.395833 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T09:30:00,R104 temperature bias +2.402778 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T09:40:00,R104 temperature bias +2.409722 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T09:50:00,R104 temperature bias +2.416667 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T10:00:00,R104 temperature bias +2.423611 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T10:10:00,R104 temperature bias +2.430556 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T10:20:00,R104 temperature bias +2.437500 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T10:30:00,R104 temperature bias +2.444444 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T10:40:00,R104 temperature bias +2.451389 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T10:50:00,R104 temperature bias +2.458333 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T11:00:00,R104 temperature bias +2.465278 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T11:10:00,R104 temperature bias +2.472222 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T11:20:00,R104 temperature bias +2.479167 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T11:30:00,R104 temperature bias +2.486111 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T11:40:00,R104 temperature bias +2.493056 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T11:50:00,R104 temperature bias +2.500000 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T12:00:00,R104 temperature bias +2.506944 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T12:10:00,R104 temperature bias +2.513889 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T12:20:00,R104 temperature bias +2.520833 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T12:30:00,R104 temperature bias +2.527778 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T12:40:00,R104 temperature bias +2.534722 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T12:50:00,R104 temperature bias +2.541667 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T13:00:00,R104 temperature bias +2.548611 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T13:10:00,R104 temperature bias +2.555556 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T13:20:00,R104 temperature bias +2.562500 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T13:30:00,R104 temperature bias +2.569444 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T13:40:00,R104 temperature bias +2.576389 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T13:50:00,R104 temperature bias +2.583333 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T14:00:00,R104 temperature bias +2.590278 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T14:10:00,R104 temperature bias +2.597222 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T14:20:00,R104 temperature bias +2.604167 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T14:30:00,R104 temperature bias +2.611111 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T14:40:00,R104 temperature bias +2.618056 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T14:50:00,R104 temperature bias +2.625000 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T15:00:00,R104 temperature bias +2.631944 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T15:10:00,R104 temperature bias +2.638889 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T15:20:00,R104 temperature bias +2.645833 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T15:30:00,R104 temperature bias +2.652778 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T15:40:00,R104 temperature bias +2.659722 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T15:50:00,R104 temperature bias +2.666667 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T16:00:00,R104 temperature bias +2.673611 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T16:10:00,R104 temperature bias +2.680556 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T16:20:00,R104 temperature bias +2.687500 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T16:30:00,R104 temperature bias +2.694444 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T16:40:00,R104 temperature bias +2.701389 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T16:50:00,R104 temperature bias +2.708333 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T17:00:00,R104 temperature bias +2.715278 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T17:10:00,R104 temperature bias +2.722222 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T17:20:00,R104 temperature bias +2.729167 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T17:30:00,R104 temperature bias +2.736111 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T17:40:00,R104 temperature bias +2.743056 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T17:50:00,R104 temperature bias +2.750000 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T18:00:00,R104 temperature bias +2.756944 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T18:10:00,R104 temperature bias +2.763889 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T18:20:00,R104 temperature bias +2.770833 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T18:30:00,R104 temperature bias +2.777778 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T18:40:00,R104 temperature bias +2.784722 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T18:50:00,R104 temperature bias +2.791667 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T19:00:00,R104 temperature bias +2.798611 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T19:10:00,R104 temperature bias +2.805556 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T19:20:00,R104 temperature bias +2.812500 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T19:30:00,R104 temperature bias +2.819444 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T19:40:00,R104 temperature bias +2.826389 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T19:50:00,R104 temperature bias +2.833333 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T20:00:00,R104 temperature bias +2.840278 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T20:10:00,R104 temperature bias +2.847222 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T20:20:00,R104 temperature bias +2.854167 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T20:30:00,R104 temperature bias +2.861111 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T20:40:00,R104 temperature bias +2.868056 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T20:50:00,R104 temperature bias +2.875000 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T21:00:00,R104 temperature bias +2.881944 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T21:10:00,R104 temperature bias +2.888889 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T21:20:00,R104 temperature bias +2.895833 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T21:30:00,R104 temperature bias +2.902778 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T21:40:00,R104 temperature bias +2.909722 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T21:50:00,R104 temperature bias +2.916667 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T22:00:00,R104 temperature bias +2.923611 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T22:10:00,R104 temperature bias +2.930556 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T22:20:00,R104 temperature bias +2.937500 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T22:30:00,R104 temperature bias +2.944444 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T22:40:00,R104 temperature bias +2.951389 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T22:50:00,R104 temperature bias +2.958333 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T23:00:00,R104 temperature bias +2.965278 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T23:10:00,R104 temperature bias +2.972222 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T23:20:00,R104 temperature bias +2.979167 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T23:30:00,R104 temperature bias +2.986111 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T23:40:00,R104 temperature bias +2.993056 C; linear ramp over the final 432 slots.
+sensor_temperature_drift,R104|Temperature|2016-01-25T23:50:00,R104 temperature bias +3.000000 C; linear ramp over the final 432 slots.
