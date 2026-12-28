@@ -59,8 +59,7 @@ python -m venv .venv
 
 The `.pbix` includes saved report data. To refresh after cloning, update the CSV paths under **Transform data → Data source settings** or in the source queries. For a live AI refresh, update `ScriptPath` in the `FactInsights` query to your local checkout, configure Python in Power BI Desktop, and set `OPENAI_API_KEY` in your environment. The reporting data generator runs offline.
 
-## Limitations and future work
 
-This portfolio demo has no connection to production systems and has not been GMP validated. The tolerances and priority score are demonstration heuristics. The report makes no automated quality decisions, and AI suggestions require human review.
+## Showcase
 
-Future work includes moving ingestion to SQL or Amazon Redshift, adding incremental loads and source freshness metrics, defining approved anomaly rules, orchestrating refresh and retries, and documenting exception handling, data ownership, and governance.
+<img width="1788" height="1002" alt="image1" src="https://github.com/user-attachments/assets/fb9952c8-4e7e-4f91-ac13-ce110b21d64c" />
