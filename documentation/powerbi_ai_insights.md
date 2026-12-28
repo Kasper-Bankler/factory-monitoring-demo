@@ -15,8 +15,7 @@ in this demo. Worker identities and individual readings stay local.
 2. In Power BI Desktop, open **File → Options and settings → Options → Python
    scripting**. Select a local Python installation with pandas. This script has
    no other third-party dependency. To install pandas for a selected interpreter,
-   run `path-to-python.exe -m pip install pandas` in PowerShell. This machine
-   also has pandas in `C:\Users\kaspe\miniforge3\python.exe`.
+   run `path-to-python.exe -m pip install pandas` in PowerShell.
 3. Open **Transform data → New Source → Blank Query → Advanced Editor**. Paste
    the contents of [FactInsights.pq](../reports/FactInsights.pq), name the query
    `FactInsights`, and select **Close & Apply**. The script path already points
